@@ -151,3 +151,7 @@ Em qualquer pergunta do programa:
 ## Observação sobre `__pycache__`
 
 Depois da primeira execução, o Python cria uma pasta `__pycache__/` com versões compiladas dos módulos. Ela é gerada automaticamente e pode ser apagada a qualquer momento, sem afetar o programa.
+
+## Google site do projeto
+
+https://sites.google.com/cesar.school/grillo-projetos01-grupo01/grillo
